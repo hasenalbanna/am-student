@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Game</title>
+  <link rel="stylesheet" href="STYLES.CSS">
+  <header>
+    <h1>AM TUDENT</h1>
+</header>
+</head>
+
+  <body>
+    <nav>
+      <ul>
+          <li><a href="HOME.html">Home</a></li>
+          </ul>
+  </nav>
+    
+  <div class="game-container">
+    <canvas id="gameCanvas" width="600" height="600"></canvas>
+    <div class="score-board">
+      
+      <p>Score: <span id="score">0</span></p>
+      <p>Distance: <span id="distance">0</span></p>
+    </div>
+    <button id="restartButton" onclick="restartGame()">Restart Game</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

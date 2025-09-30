@@ -1,0 +1,243 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 20px;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: rgb(219, 0, 0);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgb(255, 0, 0);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ff0000;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+h2 {
+    color: #ffffff;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #ff0090;
+    color: rgb(255, 0, 0);
+    border: none;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+header {
+    background-color: #ffbb00;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 20px;
+}
+
+#averageCalculator {
+    background: rgb(8, 0, 49);
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgb(101, 101, 101);
+}
+
+input[type="number"] {
+    width: 60px;
+    margin: 5px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 10px 0;
+    background-color: #007BFF;
+    color: white;
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+}
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+h2 {
+    color: #007bff;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #ff0066;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+button:hover {
+    background-color: #ffc400;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th, td {
+    border: 1px solid #ff0000;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #fff200;
+    color: rgb(0, 0, 0);
+}
+
+input[type="text"], input[type="time"] {
+    width: 90%;
+    padding: 5px;
+}
+.timer {
+    margin-bottom: 20px;
+}
+
+.timer-display {
+    font-size: 2em;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+#message {
+    margin-top: 20px;
+    background-color: #fff200;
+    color: red;
+}
+
+/*personal messsssssage*/
+.message-section {
+    margin-bottom: 20px;
+}
+
+textarea {
+    width: 10PX;
+    margin-bottom: 10px;
+}
+.card-container {
+    display: flex; /* Use flexbox for layout */
+    justify-content: space-between; /* Space between cards */
+    flex-wrap: wrap; /* Allow wrapping to next line if necessary */
+    padding: 20px; /* Padding around the container */
+}
+
+.card {
+    flex: 1; /* Allow cards to grow and fill space */
+    min-width: 220px; /* Minimum width for each card */
+    margin: 10px; /* Margin between cards */
+    perspective: 1000px; /* Perspective for 3D effect */
+}
+
+.card-content {
+    background-color: #222; /* Dark background for the card */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); /* Shadow for depth */
+    transition: transform 0.3s; /* Smooth transition for hover effects */
+    overflow: hidden; /* Prevent content overflow */
+}
+
+.card:hover .card-content {
+    transform: rotateY(10deg) rotateX(5deg); /* 3D rotation on hover */
+}
+
+.card-image {
+    width: 100%; /* Make the image responsive */
+    height: auto; /* Maintain aspect ratio */
+}
+
+.card-title {
+    color: #ffd700; /* Gold text */
+    margin: 15px 0 5px; /* Margin around the title */
+}
+
+.card-description {
+    color: #fff; /* White text */
+    margin: 0 15px 15px; /* Margin around the description */
+}
+
+.read-more {
+    display: inline-block; /* Make it an inline block for padding */
+    background-color: #ffd700; /* Gold background */
+    color: #000; /* Black text */
+    padding: 10px 20px; /* Padding for button */
+    text-decoration: none; /* Remove underline */
+    border-radius: 5px; /* Rounded corners */
+    transition: background-color 0.3s, color 0.3s; /* Smooth transitions */
+}
+
+.read-more:hover {
+    background-color: #fff; /* Change to white on hover */
+    color: #000; /* Black text on hover */
+}
+

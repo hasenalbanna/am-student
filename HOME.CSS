@@ -1,0 +1,245 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #000; /* Black background */
+    color: #fff; /* White text */
+}
+
+header {
+    background-color: #000; /* Black header */
+    color: #ffd700; /* Gold text */
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    border-bottom: 2px solid #ffd700; /* Gold border at bottom */
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: #ffd700; /* Gold links */
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #fff; /* Change to white on hover */
+}
+
+.hero {
+    background-image: url('d:\kdu\2ns semester\modules\web development\websites\1.proffesional website designs\Life and Secrets of the Deep Sea\website\BACKGROUND.gif'); /* Placeholder for ocean image */
+    color: #ffd700; /* Gold text */
+    text-align: center;
+    padding: 100px 20px;
+    background-size: cover;
+    position: relative;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 10;
+}
+
+.cta-button {
+    background-color: #ffd700; /* Gold button */
+    color: #000; /* Black text on button */
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #fff; /* Change to white on hover */
+    color: #000; /* Black text */
+}
+
+.about {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.about-columns {
+    display: flex;
+    justify-content: space-around;
+}
+
+.column {
+    width: 30%;
+}
+
+.column img {
+    width: 100px; /* Adjust icon size */
+    margin-bottom: 10px;
+}
+
+.featured-content {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #111; /* Dark background for cards */
+    border: 2px solid #ffd700; /* Gold border */
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.card h3 {
+    color: #ffd700; /* Gold text */
+}
+
+.card a {
+    color: #ffd700; /* Gold links */
+    text-decoration: none;
+}
+
+.card a:hover {
+    color: #fff; /* Change to white on hover */
+}
+
+.cta {
+    background-color: #222; /* Dark gray background */
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.cta form {
+    display: flex;
+    justify-content: center;
+}
+
+.cta input {
+    padding: 10px;
+    border: 2px solid #ffd700; /* Gold border */
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.cta button {
+    background-color: #ffd700; /* Gold button */
+    color: #000; /* Black text */
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cta button:hover {
+    background-color: #fff; /* Change to white on hover */
+    color: #000; /* Black text */
+}
+
+footer {
+    background-color: #000; /* Black footer */
+    color: #ffd700; /* Gold text */
+    text-align: center;
+    padding: 20px;
+}
+
+.footer-links {
+    margin: 10px 0;
+}
+
+.footer-links a {
+    color: #ffd700; /* Gold links */
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #fff; /* Change to white on hover */
+}
+.custom-button {
+    display: inline-block; /* Allows padding and margin to be applied */
+    background-color: #ffd700; /* Gold background */
+    color: #000; /* Black text */
+    padding: 12px 24px; /* Vertical and horizontal padding */
+    font-size: 16px; /* Font size */
+    text-decoration: none; /* Remove underline */
+    border-radius: 5px; /* Rounded corners */
+    border: 2px solid #ffd700; /* Gold border */
+    transition: background-color 0.3s, color 0.3s; /* Smooth transition for hover effects */
+    cursor: pointer; /* Change cursor to pointer on hover */
+}
+
+.custom-button:hover {
+    background-color: #fff; /* White background on hover */
+    color: #000; /* Black text on hover */
+    border: 2px solid #000; /* Black border on hover */
+}
+
+.card-container {
+    display: flex; /* Use flexbox for layout */
+    justify-content: space-between; /* Space between cards */
+    flex-wrap: wrap; /* Allow wrapping to next line if necessary */
+    padding: 20px; /* Padding around the container */
+}
+
+.card {
+    flex: 1; /* Allow cards to grow and fill space */
+    min-width: 220px; /* Minimum width for each card */
+    margin: 10px; /* Margin between cards */
+    perspective: 1000px; /* Perspective for 3D effect */
+}
+
+.card-content {
+    background-color: #222; /* Dark background for the card */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); /* Shadow for depth */
+    transition: transform 0.3s; /* Smooth transition for hover effects */
+    overflow: hidden; /* Prevent content overflow */
+}
+
+.card:hover .card-content {
+    transform: rotateY(10deg) rotateX(5deg); /* 3D rotation on hover */
+}
+
+.card-image {
+    width: 100%; /* Make the image responsive */
+    height: auto; /* Maintain aspect ratio */
+}
+
+.card-title {
+    color: #ffd700; /* Gold text */
+    margin: 15px 0 5px; /* Margin around the title */
+}
+
+.card-description {
+    color: #fff; /* White text */
+    margin: 0 15px 15px; /* Margin around the description */
+}
+textarea {
+    width: 10PX;
+    margin-bottom: 10px;
+}
+.read-more {
+    display: inline-block; /* Make it an inline block for padding */
+    background-color: #ffd700; /* Gold background */
+    color: #000; /* Black text */
+    padding: 10px 20px; /* Padding for button */
+    text-decoration: none; /* Remove underline */
+    border-radius: 5px; /* Rounded corners */
+    transition: background-color 0.3s, color 0.3s; /* Smooth transitions */
+}
+
+.read-more:hover {
+    background-color: #fff; /* Change to white on hover */
+    color: #000; /* Black text on hover */
+}

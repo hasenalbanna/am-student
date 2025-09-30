@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown Timer</title>
+    <link rel="stylesheet" href="subpagestyle.css">
+</head>
+<body>
+    <header>
+        <h1>School Student Portal</h1>
+        <nav>
+            <ul>
+                <li><a href="HOME.html">Home</a></li>
+                <li><a href="college.html">College Student</a></li>
+                <li><a href="SCHOOL.HTML">School Student</a></li>
+            </ul>
+        </nav>
+        <nav>
+            <ul>
+                <li><a href="GPA.HTML">Gpa Calculator</a></li>
+                <li><a href="TIMETABLEFORCOLLEGE.HTML">Time Table creator</a></li>
+                <li><a href="TIMERFORCOLLEGE.html">Timer</a></li>
+                <li><a href="PERSONALMESSAGEFORCOLL.HTML">personal messages</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Countdown Timer</h2>
+        <div class="timer">
+            <label for="duration">Enter Duration (minutes):</label>
+            <input type="number" id="duration" min="1" placeholder="Minutes">
+            <button onclick="startTimer()">Start Timer</button>
+        </div>
+        <div id="timerDisplay" class="timer-display"></div>
+        <div id="message"></div>
+    </main>
+    <footer>
+        <p>&copy; 2024 School Student Portal. All rights reserved.</p>
+    </footer>
+    <script src="timer.js"></script>
+</body>
+</html>

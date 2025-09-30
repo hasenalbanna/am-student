@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    background-color: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  
+    font-family: Arial, sans-serif;
+  }
+  
+  .game-container {
+    position: relative;
+  }
+  
+  canvas {
+    background:url('background.png');
+    border: 2px solid #fff;
+    background-color: #222;
+  }
+  
+  .score-board {
+    color: #fff;
+    margin-top: 10px;
+  }
+  
+  button {
+    display: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  button#restartButton.show {
+    display: block;
+  }
+  header {
+    background-color: #000; /* Black header */
+    color: #ffd700; /* Gold text */
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    border-bottom: 2px solid #ffd700; /* Gold border at bottom */
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: #ffd700; /* Gold links */
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #fff; /* Change to white on hover */
+}
+
+.hero {
+    background-image: url('d:\kdu\2ns semester\modules\web development\websites\1.proffesional website designs\Life and Secrets of the Deep Sea\website\BACKGROUND.gif'); /* Placeholder for ocean image */
+    color: #ffd700; /* Gold text */
+    text-align: center;
+    padding: 100px 20px;
+    background-size: cover;
+    position: relative;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 10;
+}
+
+.cta-button {
+    background-color: #ffd700; /* Gold button */
+    color: #000; /* Black text on button */
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #fff; /* Change to white on hover */
+    color: #000; /* Black text */
+}
+
+.about {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.about-columns {
+    display: flex;
+    justify-content: space-around;
+}
+
+.column {
+    width: 30%;
+}
+
+.column img {
+    width: 100px; /* Adjust icon size */
+    margin-bottom: 10px;
+}
+
+.featured-content {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}

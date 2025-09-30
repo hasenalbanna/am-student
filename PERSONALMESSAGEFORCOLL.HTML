@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Message</title>
+    <link rel="stylesheet" href="subpagestyle.css">
+</head>
+<body>
+    <header>
+        <h1>School Student Portal</h1>
+        <nav>
+            <ul>
+                <li><a href="HOME.html">Home</a></li>
+                <li><a href="college.html">College Student</a></li>
+                <li><a href="SCHOOL.HTML">School Student</a></li>
+            </ul>
+        </nav>
+        <nav>
+            <ul>
+                <li><a href="GPA.HTML">Gpa Calculator</a></li>
+                <li><a href="TIMETABLEFORCOLLEGE.HTML">Time Table creator</a></li>
+                <li><a href="TIMERFORCOLLEGE.html">Timer</a></li>
+                <li><a href="PERSONALMESSAGEFORCOLL.HTML">personal messages</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Personal Message</h2>
+        <div class="message-section">
+            <textarea id="personalMessage" rows="4" cols="50" placeholder="Enter your personal message here..."></textarea>
+            <br>
+            <button onclick="saveMessage()">Save Message</button>
+        </div>
+        <h3>Your Messages:</h3>
+        <ul id="messagesList"></ul>
+    </main>
+    <footer>
+        <p>&copy; 2024 School Student Portal. All rights reserved.</p>
+    </footer>
+    <script src="personalmessage.js"></script>
+</body>
+</html>
